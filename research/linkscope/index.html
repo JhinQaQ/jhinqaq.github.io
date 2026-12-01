@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#f7f8fa" />
+    <title>Private research draft · Jin Yang</title>
+    <link rel="stylesheet" href="./linkscope.css" />
+    <script src="./linkscope.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#research-app">Skip to research draft</a>
+
+    <main class="gate-shell" id="access-gate">
+      <section class="gate-notebook" aria-labelledby="gate-title">
+        <header class="gate-topbar">
+          <p>research / private / linkscope-working-notes.ipynb</p>
+          <a href="/me/" aria-label="Return to Jin Yang's homepage">JY / home</a>
+        </header>
+
+        <div class="gate-cell">
+          <div class="gate-cell__rail" aria-hidden="true">In&nbsp;[ ]</div>
+          <div class="gate-cell__main">
+            <div class="gate-cell__head">
+              <code>open(jin.linkscope_working_note)</code>
+            </div>
+            <div class="gate-cell__body">
+              <p class="gate-kicker">private working note</p>
+              <h1 id="gate-title">Open my LinkScope working note</h1>
+              <p class="gate-copy">
+                Use the shared access phrase. If I sent you the complete
+                password link, this page consumes it locally and removes it
+                from the address before opening the note.
+              </p>
+
+              <form id="unlock-form" class="unlock-form">
+                <label for="access-phrase">Access phrase</label>
+                <div class="password-row">
+                  <input
+                    id="access-phrase"
+                    name="access-phrase"
+                    type="password"
+                    autocomplete="off"
+                    minlength="16"
+                    required
+                    autofocus
+                  />
+                  <button
+                    class="reveal-button"
+                    id="reveal-phrase"
+                    type="button"
+                    aria-pressed="false"
+                    aria-label="Show access phrase"
+                  >
+                    Show
+                  </button>
+                </div>
+                <button class="unlock-button" type="submit">
+                  <span aria-hidden="true">▶</span>
+                  <span>open note</span>
+                </button>
+                <p
+                  class="gate-status"
+                  id="gate-status"
+                  role="status"
+                  aria-live="polite"
+                >
+                  The phrase stays in this browser and is never sent to a server.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <p class="gate-note">
+          Static encrypted sharing protects against casual access; it is not
+          identity-based authorization. Anyone holding the complete password
+          link can unlock the draft.
+        </p>
+      </section>
+    </main>
+
+    <main id="research-app" tabindex="-1" hidden></main>
+
+    <noscript>
+      <div class="noscript-message">
+        JavaScript is required to decrypt and display this research draft.
+      </div>
+    </noscript>
+  </body>
+</html>
